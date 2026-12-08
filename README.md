@@ -1,9 +1,11 @@
 # AID Algorithm Update Framework
 
 Code and analysis associated with *A Principled Framework for Safe Algorithm
-Updates in Automated Insulin Delivery Systems*. The manuscript submission is
-pending review. An older preprint version is available on
-[arXiv](https://arxiv.org/abs/2606.13882).
+Updates in Automated Insulin Delivery Systems*. *Diabetes Technology & Therapeutics*.  
+Paper is available [here](https://journals.sagepub.com/doi/10.1177/15209156261510530).
+
+> Dataset is in the final stages of being processed by Dryad. We will update
+> the README with a link to the data repository when it is posted.
 
 This repository contains the software and analysis used for three components of
 the paper:
