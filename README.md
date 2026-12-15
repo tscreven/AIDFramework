@@ -35,7 +35,7 @@ Xcode Command Line Tools, and Swift version 5.9 or later.
 | Analysis | Primary entry point | Documentation | Trio User Dataset File(s)
 | --- | --- | --- | --- |
 | Mechanistic in silico simulation | [`in_silico_simulation_analysis.ipynb`](in_silico_simulation_analysis.ipynb) | [`Docs/simglucose.md`](Docs/simglucose.md) | -- |
-| Shadow execution | [`OrefShadowExecutionAnalysis`](OrefShadowExecutionAnalysis) | [Pinned GitHub revision](https://github.com/kingst/OrefShadowExecutionAnalysis/tree/192f9506cadaf27053af58128337bbcada900dc5) | `output_comparison_data.zip`, `shadow_execution_data.zip` 
+| Shadow execution | [`OrefShadowExecutionAnalysis`](OrefShadowExecutionAnalysis) | [Pinned GitHub revision](https://github.com/kingst/OrefShadowExecutionAnalysis/tree/ae4b68500fe869ad93239973279de7e7fb094628) | `output_comparison_data.zip`, `shadow_execution_data.zip` 
 | Data-driven replay and case studies | [`data-driven_replay_simulation_analysis.ipynb`](data-driven_replay_simulation_analysis.ipynb) | [`Docs/simplesim.md`](Docs/simplesim.md), [`Docs/create_added_glucose.md`](Docs/create_added_glucose.md) | `data_driven_replay_and_case_study_data.zip`
 
 
@@ -48,7 +48,7 @@ reproduce Mechanistic in silico simulation results. Simulator documentation in
 ### Shadow execution
 Shadow execution analysis is contained in directory [`OrefShadowExecutionAnalysis`](OrefShadowExecutionAnalysis). 
 
-Corresponding GitHub revision: https://github.com/kingst/OrefShadowExecutionAnalysis/tree/192f9506cadaf27053af58128337bbcada900dc5.
+Corresponding GitHub revision: https://github.com/kingst/OrefShadowExecutionAnalysis/tree/ae4b68500fe869ad93239973279de7e7fb094628.
 
 ### Data-driven replay simulation & Case studies
 Run [`data-driven_replay_simulation_analysis.ipynb`](data-driven_replay_simulation_analysis.ipynb) to reproduce Data-driven replay simulation and case study results. 
