@@ -3,8 +3,7 @@
 Code and analysis associated with *A Principled Framework for Safe Algorithm
 Updates in Automated Insulin Delivery Systems*. *Diabetes Technology & Therapeutics*. Paper is available [here](https://journals.sagepub.com/doi/10.1177/15209156261510530).
 
-> Dataset is in the final stages of being processed by Dryad. We will update
-> the README with a link to the data repository when it is posted.
+**Trio User Dataset**: https://datadryad.org/dataset/doi:10.5061/dryad.4f4qrfjvs
 
 This repository contains the software and analysis used for three components of
 the paper:
@@ -33,11 +32,11 @@ Python analyses require Python version 3.12 or later. Javascript and Swift
 *oref* simulation requires a computer running macOS 13 or later, Xcode or the
 Xcode Command Line Tools, and Swift version 5.9 or later.
 
-| Analysis | Primary entry point | Documentation |
-| --- | --- | --- |
-| Mechanistic in silico simulation | [`in_silico_simulation_analysis.ipynb`](in_silico_simulation_analysis.ipynb) | [`Docs/simglucose.md`](Docs/simglucose.md) |
-| Shadow execution | [`OrefShadowExecutionAnalysis`](OrefShadowExecutionAnalysis) | [Pinned GitHub revision](https://github.com/kingst/OrefShadowExecutionAnalysis/tree/192f9506cadaf27053af58128337bbcada900dc5) |
-| Data-driven replay and case studies | [`data-driven_replay_simulation_analysis.ipynb`](data-driven_replay_simulation_analysis.ipynb) | [`Docs/simplesim.md`](Docs/simplesim.md), [`Docs/create_added_glucose.md`](Docs/create_added_glucose.md) |
+| Analysis | Primary entry point | Documentation | Trio User Dataset File(s)
+| --- | --- | --- | --- |
+| Mechanistic in silico simulation | [`in_silico_simulation_analysis.ipynb`](in_silico_simulation_analysis.ipynb) | [`Docs/simglucose.md`](Docs/simglucose.md) | -- |
+| Shadow execution | [`OrefShadowExecutionAnalysis`](OrefShadowExecutionAnalysis) | [Pinned GitHub revision](https://github.com/kingst/OrefShadowExecutionAnalysis/tree/192f9506cadaf27053af58128337bbcada900dc5) | `output_comparison_data.zip`, `shadow_execution_data.zip` 
+| Data-driven replay and case studies | [`data-driven_replay_simulation_analysis.ipynb`](data-driven_replay_simulation_analysis.ipynb) | [`Docs/simplesim.md`](Docs/simplesim.md), [`Docs/create_added_glucose.md`](Docs/create_added_glucose.md) | `data_driven_replay_and_case_study_data.zip`
 
 
 ### Mechanistic in silico simulation
@@ -317,4 +316,17 @@ All commands support `-` for STDIN and STDOUT:
 
 ```bash
 cat input.json | swift run oref-swift iob -i - -o -
+```
+
+## Citation
+Please use the below citation if this software and/or dataset was used in your research:
+```
+@article{AID-Framework,
+    author  = {Thomas Screven and Ziqiang ``Joe'' Zhu and Deniz Cengiz and Rayhan A. Lal and Korey K. Hood and Samuel T. King},
+    title   = {A Principled Framework for Safe Algorithm Updates in Automated Insulin Delivery Systems},
+    journal = {Diabetes Technology \& Therapeutics},
+    year    = {2026},
+    doi     = {10.1177/15209156261510530},
+    url     = {https://doi.org/10.1177/15209156261510530}
+}
 ```
